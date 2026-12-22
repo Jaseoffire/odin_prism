@@ -15,4 +15,4 @@ It is worth Noting that these bindings only support Windows, Mac, and Linux as o
 Thanks to Ethindp for putting the initial library together. Cross-platform accessibility is still very much in its infancy, so any additional contribution is welcome.
 
 ## License
-For ease of licensing, these bindings share the same license as the original in the form of the Mozilla Public License (MPL) 2.0. The foll text of said license can be found in the license file.
+For ease of licensing, these bindings share the same license as the original in the form of the Mozilla Public License (MPL) 2.0. The full text of said license can be found in the license file.
