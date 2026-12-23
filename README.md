@@ -12,7 +12,12 @@ Once that's done, put the headers and necessary libs in this folder, and have fu
 It is worth Noting that these bindings only support Windows, Mac, and Linux as of the time of this writing. I do intend to support the other targets when I can.
 
 ## Thanks
-Thanks to Ethindp for putting the initial library together. Cross-platform accessibility is still very much in its infancy, so any additional contribution is welcome.
+Thanks to Ethindp for putting the initial library together.
+I'd also like to thank karl-zylinski for the bindings generator used to get this project started. Things would have been a lot mor tedious without it. You can find it at:
+
+https://github.com/karl-zylinski/odin-c-bindgen
+
+Cross-platform accessibility is still very much in its infancy, so any additional contribution is welcome.
 
 ## License
 For ease of licensing, these bindings share the same license as the original in the form of the Mozilla Public License (MPL) 2.0. The full text of said license can be found in the license file.
